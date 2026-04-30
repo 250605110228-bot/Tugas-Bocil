@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Mockup Aplikasi - UTS Ekonomi Bisnis Digital</title>
+    <!-- Menggunakan Paper CSS untuk gaya sketsa ala Balsamiq -->
+    <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css">
+    <style>
+        body { padding: 20px; background-color: #f0f0f0; }
+        .phone-container {
+            width: 360px;
+            height: 640px;
+            background: white;
+            border: 5px solid #333;
+            border-radius: 20px;
+            margin: 0 auto;
+            overflow-y: auto;
+            padding: 15px;
+            box-shadow: 10px 10px 0px #000;
+        }
+        .header { border-bottom: 2px dashed #333; padding-bottom: 10px; margin-bottom: 20px; }
+        .product-card { border: 2px solid #333; padding: 10px; margin-bottom: 10px; }
+        .footer-nav { 
+            position: sticky; bottom: 0; background: white; 
+            border-top: 2px dashed #333; display: flex; justify-content: space-around;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        <!-- Header -->
+        <div class="header">
+            <h4 style="margin:0;">EcoMart App</h4>
+            <input type="text" placeholder="Cari produk UMKM..." class="input-block">
+        </div>
+
+        <!-- Banner Sketsa -->
+        <div style="background: #f7399f; height: 100px; border: 2px solid #333; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+            <p><strong>[ BANNER PROMO ]</strong></p>
+        </div>
+
+        <!-- Daftar Produk -->
+        <h5>Produk Terbaru</h5>
+        <div class="product-card">
+            <div style="height: 80px; background: #ddd; margin-bottom: 5px;"></div>
+            <p style="margin:0;"><strong>Dinsam Mentai</strong></p>
+            <p style="margin:0; color: green;">Rp 45.000</p>
+            <button class="btn-small border">Beli</button>
+        </div>
+
+        <div class="product-card">
+            <div style="height: 80px; background: #ddd; margin-bottom: 5px;"></div>
+            <p style="margin:0;"><strong>es teh anget</strong></p>
+            <p style="margin:0; color: green;">Rp 15.000</p>
+            <button class="btn-small border">Beli</button>
+        </div>
+
+        <!-- Footer Navigasi -->
+        <div class="footer-nav">
+            <small>🏠 Home</small>
+            <small>🛒 Cart</small>
+            <small>👤 Profile</small>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 20px;">
+        <p><em>Rancangan Interface untuk UTS Ekonomi Bisnis Digital</em></p>
+    </div>
+
+</body>
+</html>
